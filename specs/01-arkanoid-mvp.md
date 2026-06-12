@@ -1,6 +1,6 @@
 # SPEC 01 — MVP jugable de Arkanoid
 
-> **Status:** Draft · **Depends on:** — · **Date:** 2026-06-12
+> **Status:** Approved · **Depends on:** — · **Date:** 2026-06-12
 > **Objective:** Construir el núcleo jugable de Arkanoid: paleta (teclado + mouse), bola, nivel único de bloques de un golpe, 3 vidas, score en pantalla, pantallas de inicio y game over, sonidos y explosiones animadas.
 
 ## Scope
