@@ -210,8 +210,10 @@ function drawHUD() {
   ctx.font      = '16px monospace';
   ctx.textAlign = 'left';
   ctx.fillText(`Score: ${state.score}`, 8, 20);
-  ctx.textAlign = 'right';
-  ctx.fillText(`Lives: ${state.lives}`, CANVAS_W - 8, 20);
+  const ballSize = 12;
+  for (let i = 0; i < state.lives; i++) {
+    drawSprite(ctx, 'ball', CANVAS_W - 8 - (ballSize + 4) * (i + 1), 6, ballSize, ballSize);
+  }
 }
 
 function drawStart() {
