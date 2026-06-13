@@ -43,11 +43,11 @@ let explosions = [];
 
 ## Acceptance criteria
 
-- [ ] Al romper un bloque aparece una animación de 4 frames en su posición.
-- [ ] El color de la animación corresponde al color del bloque destruido.
-- [ ] La animación dura exactamente 150 ms y desaparece al terminar.
-- [ ] Múltiples explosiones simultáneas se renderizan sin interferencia.
-- [ ] El array `explosions` queda vacío cuando no hay animaciones activas.
+- [x] Al romper un bloque aparece una animación de 4 frames en su posición.
+- [x] El color de la animación corresponde al color del bloque destruido.
+- [x] La animación dura exactamente 150 ms y desaparece al terminar.
+- [x] Múltiples explosiones simultáneas se renderizan sin interferencia.
+- [x] El array `explosions` queda vacío cuando no hay animaciones activas.
 
 ## Decisions
 
